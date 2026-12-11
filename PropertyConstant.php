@@ -2,8 +2,7 @@
 
 namespace Pbo\Marketplace;
 
-trait Produk
-{
+trait Produk {
     private string $kode;
     private string $nama;
     private int $harga;
